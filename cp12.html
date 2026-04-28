@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>13&nbsp; Dependency Structures – Position Reputation Advantage</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./p5.html" rel="next">
+<link href="./cp11.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p4.html">Part IV — Leverage and Optionality</a></li><li class="breadcrumb-item"><a href="./cp12.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Dependency Structures</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Position Reputation Advantage</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part I — Position as Relational Power</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What Is Position?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Visibility and Attention</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Weight of Speech</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part II — Credibility and Reputation</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 4 — Credibility</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reputation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Reputation Damage and Recovery</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part III — Status, Scarcity, and Social Proof</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Status and Recognition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Scarcity and Perceived Value</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Social Proof and Association</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part IV — Leverage and Optionality</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Leverage</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Optionality and Exit Power</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp12.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Dependency Structures</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part V — Narrative and Frame Control</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Being Defined by Others</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Self-Definition and Framing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Public Position and Audience</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part VI — Ethical Advantage</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Advantage Without Domination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Weak Position, Neediness, and Recovery</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Position Audit</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p4.html">Part IV — Leverage and Optionality</a></li><li class="breadcrumb-item"><a href="./cp12.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Dependency Structures</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Dependency Structures</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="how-needing-being-needed-and-reducing-need-shape-advantage." class="level4">
+<h4 class="anchored" data-anchor-id="how-needing-being-needed-and-reducing-need-shape-advantage.">How needing, being needed, and reducing need shape advantage.</h4>
+<p>Dependency is the structure of need between people.</p>
+<p>It asks:</p>
+<pre><code>Who needs whom?
+For what?
+How much?
+How urgently?
+With what alternatives?
+At what cost of losing access?</code></pre>
+<p>Dependency is one of the deepest forces beneath position.</p>
+<p>People often speak as if human interaction is mainly about personality, emotion, communication, attraction, persuasion, or moral intention. These things matter. But beneath them, dependency quietly shapes behavior.</p>
+<p>A person who needs more may tolerate more.<br>
+A person who is needed more may have more room.<br>
+A person who cannot leave may accept weaker terms.<br>
+A person who can reduce dependency may recover dignity.<br>
+A person who controls what others need may gain leverage.<br>
+A person who depends entirely on one source of value may become vulnerable.</p>
+<pre><code>Dependency = need + access + alternatives + cost of loss.</code></pre>
+<p>Dependency does not automatically mean weakness.</p>
+<p>All human beings depend on others.</p>
+<p>We depend on care, language, recognition, cooperation, work, institutions, money, intimacy, trust, and shared reality.</p>
+<p>The problem is not dependency itself.</p>
+<p>The problem is <strong>unexamined, asymmetric, excessive, or exploitative dependency</strong>.</p>
+<hr>
+</section>
+<section id="dependency-is-not-failure" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-is-not-failure">Dependency Is Not Failure</h4>
+<p>A serious theory of position must avoid a false ideal of total independence.</p>
+<p>No human being is fully independent.</p>
+<p>A person who believes they need no one is usually either deceiving themselves, isolated, privileged by hidden support, or emotionally defended against vulnerability.</p>
+<p>Human life is built through dependence and interdependence.</p>
+<p>Children depend on caregivers.<br>
+Workers depend on institutions and markets.<br>
+Friends depend on trust.<br>
+Partners depend on emotional reliability.<br>
+Citizens depend on law and infrastructure.<br>
+Communities depend on cooperation.<br>
+Leaders depend on followers.<br>
+Experts depend on recognition from fields.</p>
+<pre><code>Dependence is not automatically weakness.
+Dependence becomes weakness when it destroys choice, dignity, or truthful perception.</code></pre>
+<p>Healthy dependency allows people to coordinate and support one another.</p>
+<p>Unhealthy dependency traps one side, distorts behavior, and creates exploitable vulnerability.</p>
+<p>This chapter studies the difference.</p>
+<hr>
+</section>
+<section id="needing-and-being-needed" class="level4">
+<h4 class="anchored" data-anchor-id="needing-and-being-needed">Needing and Being Needed</h4>
+<p>Dependency has two sides:</p>
+<pre><code>needing;
+being needed.</code></pre>
+<p>To need someone is to rely on them for something valuable.</p>
+<p>To be needed is to provide something others rely on.</p>
+<p>Both affect position.</p>
+<p>A person who needs another too much may lose bargaining power.</p>
+<p>A person who is needed by others may gain leverage.</p>
+<p>But the structure is not always simple.</p>
+<p>A person may be needed for labor but still underpaid.<br>
+A person may be needed emotionally but still disrespected.<br>
+A person may be needed by a system but remain invisible.<br>
+A person may be desired but not protected.<br>
+A person may be loved but still controlled.<br>
+A person may be indispensable but exhausted.</p>
+<p>Being needed is not the same as being valued.</p>
+<pre><code>Need creates dependence.
+Recognition turns dependence into value.
+Access control turns value into leverage.</code></pre>
+<p>Without recognition and access control, being needed can become exploitation.</p>
+<hr>
+</section>
+<section id="dependency-and-position" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-position">Dependency and Position</h4>
+<p>Dependency shapes position because it changes what each side can risk.</p>
+<p>A person who needs more has less room to refuse.</p>
+<p>A person who is needed more has more room to set terms.</p>
+<p>But this must be measured carefully.</p>
+<p>The question is not simply:</p>
+<pre><code>Do I need them?</code></pre>
+<p>The question is:</p>
+<pre><code>Do I need them more than they need me?
+What happens if I lose access?
+What happens if they lose access to me?
+Who has alternatives?
+Who can absorb the loss?</code></pre>
+<p>Position is often determined by the <strong>relative cost of loss</strong>.</p>
+<pre><code>The side that suffers less from exit usually has stronger position.</code></pre>
+<p>This is why dependency is central to leverage.</p>
+<p>The more one side depends on the other, the more bargaining power shifts.</p>
+<hr>
+</section>
+<section id="dependency-is-often-hidden" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-is-often-hidden">Dependency Is Often Hidden</h4>
+<p>Dependency is not always visible.</p>
+<p>People may hide need because need exposes vulnerability.</p>
+<p>A person may appear independent while secretly needing approval.<br>
+A person may appear powerful while secretly needing admiration.<br>
+A person may appear generous while secretly needing to be needed.<br>
+A person may appear loyal while secretly fearing abandonment.<br>
+A person may appear confident while needing status to feel real.<br>
+A person may appear calm while needing financial support they cannot acknowledge.</p>
+<p>Hidden dependency still shapes behavior.</p>
+<p>It appears through overreaction, avoidance, control, jealousy, resentment, flattery, manipulation, compliance, panic, or inability to leave.</p>
+<pre><code>Unacknowledged dependency governs behavior from below.</code></pre>
+<p>To understand position, do not only ask what a person claims to need.</p>
+<p>Watch what they cannot risk losing.</p>
+<hr>
+</section>
+<section id="material-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="material-dependency">Material Dependency</h4>
+<p>Material dependency involves money, housing, food, transportation, healthcare, employment, legal status, tools, infrastructure, or physical security.</p>
+<p>This is the most concrete form of dependency.</p>
+<p>A person who depends materially on another person or institution may have limited room to refuse.</p>
+<p>They may tolerate poor work conditions because they need income.<br>
+They may remain in a bad relationship because they cannot afford to leave.<br>
+They may obey a family system because housing depends on compliance.<br>
+They may avoid conflict because legal status is vulnerable.<br>
+They may overwork because losing the role would threaten survival.</p>
+<pre><code>Material dependency makes power concrete.</code></pre>
+<p>Advice that ignores material dependency is often shallow.</p>
+<p>It is easy to say:</p>
+<pre><code>Just set boundaries.
+Just leave.
+Just say no.
+Just choose yourself.</code></pre>
+<p>But if the person lacks money, safety, housing, legal protection, or alternatives, the boundary may not be immediately usable.</p>
+<p>Reducing material dependency often requires step-by-step structural work:</p>
+<pre><code>savings;
+skills;
+documents;
+income alternatives;
+legal knowledge;
+safe housing;
+transportation;
+health stability;
+support network;
+market information.</code></pre>
+<p>Material independence is not ego.<br>
+It is position infrastructure.</p>
+<hr>
+</section>
+<section id="emotional-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="emotional-dependency">Emotional Dependency</h4>
+<p>Emotional dependency involves reliance on another person, group, audience, or relationship for regulation, worth, identity, reassurance, belonging, or meaning.</p>
+<p>Emotional dependency can be intense even when material dependency is low.</p>
+<p>A person may have money but still be unable to leave someone’s approval.<br>
+They may have status but still need one audience’s admiration.<br>
+They may have friends but still need one person’s response to feel stable.<br>
+They may have ability but still need a parent, mentor, partner, or institution to confirm their value.</p>
+<pre><code>Emotional dependency says:
+My internal stability depends too much on your response.</code></pre>
+<p>Emotional dependency weakens position because it creates visible need.</p>
+<p>The person may chase, overexplain, apologize too quickly, tolerate disrespect, fear silence, or accept emotional crumbs.</p>
+<p>They may not be trapped materially, but they are trapped psychologically.</p>
+<p>Reducing emotional dependency requires more than pretending not to care.</p>
+<p>It requires building internal regulation, multiple sources of connection, self-definition, meaningful work, body stability, and tolerance for loss.</p>
+<hr>
+</section>
+<section id="recognition-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="recognition-dependency">Recognition Dependency</h4>
+<p>Recognition dependency is dependence on being seen, praised, chosen, admired, or validated.</p>
+<p>It is especially powerful in public, creative, professional, romantic, and status-sensitive fields.</p>
+<p>A person with recognition dependency may constantly ask:</p>
+<pre><code>Did they notice me?
+Did they praise me?
+Did they invite me?
+Did they respond?
+Did they compare me favorably?
+Did they choose someone else?
+Am I still important?</code></pre>
+<p>Recognition dependency weakens position because it makes the person govern themselves according to external reaction.</p>
+<p>They may perform instead of build.<br>
+They may chase visibility instead of value.<br>
+They may avoid unpopular truth.<br>
+They may become jealous of others’ recognition.<br>
+They may over-adapt to audience taste.<br>
+They may collapse when ignored.</p>
+<pre><code>When recognition becomes oxygen, the audience becomes owner.</code></pre>
+<p>Recognition is humanly meaningful.</p>
+<p>But if one source of recognition becomes necessary for selfhood, position becomes fragile.</p>
+<p>A person must build recognition across multiple fields and also build identity beneath recognition.</p>
+<hr>
+</section>
+<section id="access-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="access-dependency">Access Dependency</h4>
+<p>Access dependency occurs when a person relies heavily on one gatekeeper, institution, relationship, platform, audience, or network for opportunity.</p>
+<p>Examples:</p>
+<pre><code>one boss controls career advancement;
+one client controls income;
+one platform controls visibility;
+one mentor controls legitimacy;
+one partner controls belonging;
+one friend group controls social identity;
+one institution controls credential access;
+one family controls money or approval.</code></pre>
+<p>Access dependency creates vulnerability because losing one channel creates disproportionate harm.</p>
+<p>The gatekeeper may not even need to act cruelly.</p>
+<p>The structure itself creates pressure.</p>
+<pre><code>Single-source access creates weak position.</code></pre>
+<p>To reduce access dependency, a person must diversify channels.</p>
+<p>Build more than one route to income, recognition, support, belonging, opportunity, and meaning.</p>
+<p>The goal is not to distrust everyone.</p>
+<p>The goal is to avoid placing one’s whole future in one doorway.</p>
+<hr>
+</section>
+<section id="dependency-on-being-needed" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-on-being-needed">Dependency on Being Needed</h4>
+<p>Some people are not only dependent on others.</p>
+<p>They are dependent on being needed.</p>
+<p>They gain identity from being useful, indispensable, rescuing, supporting, fixing, advising, absorbing, providing, or sacrificing.</p>
+<p>This can look generous, but it may conceal a dependency structure.</p>
+<p>The person may feel anxious when others no longer need them.<br>
+They may overhelp to maintain importance.<br>
+They may create dependency in others to avoid being abandoned.<br>
+They may neglect their own growth because being needed gives them position.<br>
+They may resent the people they help because help becomes unreciprocated.</p>
+<pre><code>Dependency on being needed says:
+I feel valuable only when someone relies on me.</code></pre>
+<p>This weakens position in a hidden way.</p>
+<p>The person appears important, but their importance depends on others remaining dependent.</p>
+<p>Healthy strength helps others become more capable.</p>
+<p>Unhealthy need-to-be-needed keeps others dependent so one’s role remains secure.</p>
+<hr>
+</section>
+<section id="mutual-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="mutual-dependency">Mutual Dependency</h4>
+<p>Mutual dependency exists when both sides need each other.</p>
+<p>This can be healthy.</p>
+<p>A team may rely on each member’s contribution.<br>
+Partners may rely on each other’s care.<br>
+Friends may rely on trust and support.<br>
+A company and worker may rely on each other’s value.<br>
+A community may rely on shared participation.</p>
+<p>Mutual dependency becomes healthy when it is:</p>
+<pre><code>recognized;
+fair;
+reciprocal;
+bounded;
+truthful;
+repairable;
+not based on coercion;
+not based on hidden captivity.</code></pre>
+<p>Healthy mutual dependency creates stability and trust.</p>
+<p>It says:</p>
+<pre><code>We both matter here.
+We both contribute.
+We both have responsibilities.
+We both have some room.</code></pre>
+<p>This is different from one-sided dependence.</p>
+<p>Mutual dependency can support dignity when each side has enough agency.</p>
+<hr>
+</section>
+<section id="asymmetric-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="asymmetric-dependency">Asymmetric Dependency</h4>
+<p>Asymmetric dependency occurs when one side needs the other much more than the other side needs them.</p>
+<p>This creates a power imbalance.</p>
+<p>The more dependent side may fear conflict, tolerate poor terms, accept disrespect, or lose self-definition.</p>
+<p>The less dependent side may gain power, even without intending to exploit.</p>
+<pre><code>Asymmetric dependency = unequal cost of loss.</code></pre>
+<p>Asymmetry appears in many fields:</p>
+<pre><code>employer and worker;
+celebrity and fan;
+teacher and student;
+parent and child;
+wealthy partner and financially dependent partner;
+platform and creator;
+landlord and tenant;
+gatekeeper and applicant;
+emotionally avoidant person and anxious pursuer;
+institution and individual.</code></pre>
+<p>Asymmetry is not automatically abusive.</p>
+<p>Some asymmetry is natural and unavoidable.</p>
+<p>But asymmetry requires ethical discipline.</p>
+<p>The stronger side must not exploit dependency.</p>
+<p>The weaker side must build alternatives where possible.</p>
+<hr>
+</section>
+<section id="exploitative-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="exploitative-dependency">Exploitative Dependency</h4>
+<p>Exploitative dependency occurs when one party uses another’s need to reduce their agency, extract value, enforce obedience, or prevent exit.</p>
+<p>It may involve:</p>
+<pre><code>withholding resources;
+threatening abandonment;
+controlling information;
+creating isolation;
+making help conditional on submission;
+using money to control behavior;
+using affection to control behavior;
+using status to silence dissent;
+using access to demand compliance;
+creating confusion so the other side cannot act clearly.</code></pre>
+<p>Exploitative dependency is one of the most dangerous uses of position.</p>
+<p>It turns need into a trap.</p>
+<pre><code>Exploitation begins when another person’s dependency is treated as permission to reduce them.</code></pre>
+<p>Ethical position requires the opposite.</p>
+<p>If someone depends on you, your responsibility increases.</p>
+<p>Their need is not a license to dominate.</p>
+<hr>
+</section>
+<section id="dependency-and-over-tolerance" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-over-tolerance">Dependency and Over-Tolerance</h4>
+<p>Dependency often appears as over-tolerance.</p>
+<p>A person accepts what they would reject if they had more options.</p>
+<p>They tolerate disrespect, ambiguity, low effort, unpaid labor, emotional neglect, unstable promises, poor terms, humiliation, or exploitation because leaving feels too costly.</p>
+<p>Over-tolerance is not always weakness of character.</p>
+<p>Often it is evidence of dependency.</p>
+<pre><code>What a person tolerates often reveals what they fear losing.</code></pre>
+<p>To reduce over-tolerance, do not only strengthen willpower.</p>
+<p>Strengthen the structure that makes refusal survivable.</p>
+<p>Ask:</p>
+<pre><code>What do I need so that I can stop accepting this?
+Money?
+Support?
+Evidence?
+Skill?
+Housing?
+Legal protection?
+Emotional regulation?
+Another field?
+Another identity?</code></pre>
+<p>Tolerance changes when exit becomes possible.</p>
+<hr>
+</section>
+<section id="dependency-and-self-deception" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-self-deception">Dependency and Self-Deception</h4>
+<p>Dependency often creates self-deception.</p>
+<p>When a person cannot afford to see the truth, they may unconsciously distort reality.</p>
+<p>They may tell themselves:</p>
+<pre><code>They did not mean it.
+This is normal.
+I am asking too much.
+It will change soon.
+I cannot do better.
+This opportunity is unique.
+This person is my only chance.
+I should be grateful.
+It is not exploitation if I chose it.</code></pre>
+<p>These thoughts may protect them from immediate pain, but they also preserve captivity.</p>
+<pre><code>Dependency can make truth feel dangerous.</code></pre>
+<p>This is why reducing dependency improves perception.</p>
+<p>When a person has alternatives, they can see more clearly.</p>
+<p>They no longer need to make the current arrangement look better than it is.</p>
+<hr>
+</section>
+<section id="dependency-and-control" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-control">Dependency and Control</h4>
+<p>Control often grows where dependency is strong.</p>
+<p>The dependent side may try to control the stronger side to reduce anxiety.</p>
+<p>The stronger side may try to control the dependent side to preserve advantage.</p>
+<p>Both forms are unhealthy.</p>
+<p>The dependent side may control through:</p>
+<pre><code>pleading;
+guilt;
+monitoring;
+jealousy;
+emotional escalation;
+constant checking;
+threats of collapse;
+forced reassurance.</code></pre>
+<p>The stronger side may control through:</p>
+<pre><code>withholding;
+delay;
+conditional access;
+threats;
+punishment;
+information control;
+financial control;
+emotional unpredictability.</code></pre>
+<p>Dependency turns relation into management.</p>
+<p>Instead of free participation, both sides begin regulating each other’s access, mood, and response.</p>
+<p>Healthy relation requires enough security and optionality that control becomes less necessary.</p>
+<hr>
+</section>
+<section id="dependency-and-dignity" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-dignity">Dependency and Dignity</h4>
+<p>Dignity requires that a person not be reduced to their need.</p>
+<p>A person may need help and still deserve respect.<br>
+A person may be poor and still deserve voice.<br>
+A person may be emotionally vulnerable and still deserve boundaries.<br>
+A person may lack options and still deserve agency.<br>
+A person may depend temporarily and still remain fully human.</p>
+<pre><code>Dependency does not erase dignity.</code></pre>
+<p>This principle is essential.</p>
+<p>A theory of position must not become contempt for the dependent.</p>
+<p>Everyone becomes dependent at different moments: childhood, illness, grief, unemployment, migration, aging, failure, crisis, love, learning.</p>
+<p>Ethical strength recognizes dependency without humiliation.</p>
+<p>The goal is not to shame need.</p>
+<p>The goal is to prevent need from becoming a mechanism of domination.</p>
+<hr>
+</section>
+<section id="reducing-dependency" class="level4">
+<h4 class="anchored" data-anchor-id="reducing-dependency">Reducing Dependency</h4>
+<p>Reducing dependency means increasing one’s ability to survive, choose, negotiate, and remain truthful without a single source of access.</p>
+<p>It does not mean eliminating all need.</p>
+<p>It means reducing dangerous concentration of need.</p>
+<p>Dependency is reduced through:</p>
+<pre><code>diversifying income;
+building savings;
+developing skills;
+strengthening health;
+forming multiple relationships;
+building community;
+creating independent work;
+learning law and institutions;
+building reputation across fields;
+documenting contribution;
+building emotional regulation;
+developing self-definition;
+reducing addiction to approval;
+creating alternative access channels;
+learning to tolerate silence and loss.</code></pre>
+<p>Reducing dependency is usually gradual.</p>
+<p>It may begin with small moves:</p>
+<pre><code>one saved amount;
+one new skill;
+one honest conversation;
+one boundary;
+one friend outside the system;
+one documented achievement;
+one independent project;
+one less overexplanation;
+one refusal that does not destroy you.</code></pre>
+<p>Each small move creates more room.</p>
+<hr>
+</section>
+<section id="being-needed-without-being-consumed" class="level4">
+<h4 class="anchored" data-anchor-id="being-needed-without-being-consumed">Being Needed Without Being Consumed</h4>
+<p>A strong position often involves being needed.</p>
+<p>But one must learn to be needed without being consumed.</p>
+<p>This requires access control, boundaries, role clarity, and reciprocity.</p>
+<p>Ask:</p>
+<pre><code>What do people need from me?
+Is that need appropriate?
+Is it recognized?
+Is it reciprocal?
+Is it sustainable?
+Is it being used to avoid their own growth?
+Is it turning me into infrastructure?
+Do I have the right to say no?</code></pre>
+<p>Being needed becomes dangerous when it has no boundary.</p>
+<p>A person may become the emotional caretaker, unpaid consultant, invisible organizer, reliable rescuer, or silent absorber of the field.</p>
+<p>They are needed, but not free.</p>
+<pre><code>To be needed with dignity, one must govern access to what others need.</code></pre>
+<hr>
+</section>
+<section id="dependency-and-replacement" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-replacement">Dependency and Replacement</h4>
+<p>Dependency is connected to replacement.</p>
+<p>If a person can be easily replaced, others depend less on them.</p>
+<p>If a person cannot replace the other side, they depend more.</p>
+<p>Replacement difficulty shifts position.</p>
+<p>A worker with rare skills is less replaceable.<br>
+A worker with generic labor and no bargaining structure is more replaceable.<br>
+A partner who provides deep trust, care, and shared history is less replaceable.<br>
+A person who only provides attention but has no boundaries may become replaceable.<br>
+A creator with a unique voice is less replaceable.<br>
+A creator who only follows trends is more replaceable.</p>
+<pre><code>The harder you are to replace,
+the less one-sided your dependency becomes.</code></pre>
+<p>But irreplaceability must not become a prison.</p>
+<p>If others cannot function without you, they may cling, exploit, or resist your growth.</p>
+<p>Healthy irreplaceability is contribution with boundaries, not captivity through indispensability.</p>
+<hr>
+</section>
+<section id="dependency-and-power-reversal" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-power-reversal">Dependency and Power Reversal</h4>
+<p>Sometimes dependency changes over time.</p>
+<p>A person who once needed a field may later become needed by it.</p>
+<p>A student becomes an expert.<br>
+An employee becomes a key operator.<br>
+A junior partner becomes the source of growth.<br>
+A creator becomes the audience’s reference point.<br>
+A dependent child becomes a caregiver.<br>
+A once-ignored outsider becomes central.</p>
+<p>Dependency is dynamic.</p>
+<pre><code>Position changes when the direction of need changes.</code></pre>
+<p>This is why long-term development matters.</p>
+<p>A weak position today is not permanent if the person builds rare value, credibility, reputation, and alternatives.</p>
+<p>But power reversal must be handled ethically.</p>
+<p>A person who was once powerless may be tempted to dominate when they gain leverage.</p>
+<p>Responsible strength means not reproducing the humiliation one escaped.</p>
+<hr>
+</section>
+<section id="dependency-and-gratitude" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-gratitude">Dependency and Gratitude</h4>
+<p>Dependency often involves gratitude.</p>
+<p>When someone gives support, opportunity, shelter, protection, teaching, or access, gratitude is appropriate.</p>
+<p>But gratitude can become captivity if it removes the right to boundaries.</p>
+<p>A person may think:</p>
+<pre><code>They helped me, so I can never disagree.
+They gave me access, so I must accept everything.
+They supported me once, so I owe unlimited loyalty.</code></pre>
+<p>This is dangerous.</p>
+<p>Gratitude acknowledges help.<br>
+It does not erase agency.</p>
+<pre><code>Gratitude is not permanent ownership.</code></pre>
+<p>A healthy benefactor does not use past help to demand total submission.</p>
+<p>A healthy recipient does not deny the help, but also does not surrender selfhood forever.</p>
+<hr>
+</section>
+<section id="dependency-and-debt" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-debt">Dependency and Debt</h4>
+<p>Debt is a formalized dependency.</p>
+<p>It may be financial, emotional, social, moral, or symbolic.</p>
+<p>Debt gives the other side claim over future action.</p>
+<p>Some debt is legitimate.</p>
+<p>People should repay money, honor commitments, acknowledge help, and repair harm.</p>
+<p>But debt can also be weaponized.</p>
+<p>A person may be kept in permanent guilt.<br>
+A favor may be turned into control.<br>
+An old mistake may be used to silence all future boundaries.<br>
+A past rescue may become lifelong authority.</p>
+<pre><code>Debt becomes domination when repayment has no clear end.</code></pre>
+<p>Healthy debt has proportion, clarity, and closure.</p>
+<p>Unhealthy debt becomes an endless tool of control.</p>
+<hr>
+</section>
+<section id="dependency-and-exit-strategy" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-and-exit-strategy">Dependency and Exit Strategy</h4>
+<p>Reducing dependency often requires an exit strategy.</p>
+<p>An exit strategy is a prepared path out of an unhealthy, weak, or exploitative dependency.</p>
+<p>It may include:</p>
+<pre><code>saving money;
+securing documents;
+building support;
+learning rights;
+finding alternative housing;
+finding alternative work;
+creating evidence records;
+reducing emotional exposure;
+setting staged boundaries;
+consulting trusted advisors;
+building skills;
+planning communication;
+choosing timing.</code></pre>
+<p>An exit strategy does not always mean immediate exit.</p>
+<p>Sometimes it means making exit possible so that staying becomes freer.</p>
+<pre><code>Exit strategy converts helplessness into option.</code></pre>
+<p>Once exit becomes possible, the person’s posture changes.</p>
+<p>They can negotiate more clearly.</p>
+<p>They can see reality more accurately.</p>
+<p>They can stop begging for minimal respect.</p>
+<hr>
+</section>
+<section id="dependency-audit" class="level4">
+<h4 class="anchored" data-anchor-id="dependency-audit">Dependency Audit</h4>
+<p>A dependency audit asks:</p>
+<pre><code>Who do I need?
+For what?
+How urgently?
+
+Who needs me?
+For what?
+Is that need recognized?
+
+Where is dependency mutual?
+Where is it one-sided?
+
+Where am I materially dependent?
+Where am I emotionally dependent?
+Where am I recognition-dependent?
+Where am I access-dependent?
+
+What can I not afford to lose?
+What truth do I avoid because losing access would hurt too much?
+
+Where do I tolerate what I should not tolerate?
+
+What alternatives do I have?
+What alternatives are only imaginary?
+
+Who controls access to something I need?
+
+Where am I needed but not valued?
+Where am I valued but overconsumed?
+
+What dependency makes my boundaries weak?
+
+What small structure would reduce this dependency?
+
+What would make exit possible?
+What would make staying a choice?</code></pre>
+<p>These questions reveal the hidden architecture beneath many emotional and strategic problems.</p>
+<hr>
+</section>
+<section id="chapter-thesis" class="level4">
+<h4 class="anchored" data-anchor-id="chapter-thesis">Chapter Thesis</h4>
+<p>Dependency structures determine who has room to choose, refuse, negotiate, tolerate, leave, or define terms.</p>
+<p>Need is not shameful.<br>
+Being needed is not automatically power.<br>
+Independence is never absolute.</p>
+<p>The central principle of this chapter is:</p>
+<pre><code>Position is shaped by the structure of need: who depends on whom, for what, with what alternatives, and at what cost of loss.</code></pre>
+<p>Dependency becomes dangerous when it is hidden, asymmetric, excessive, exploitative, or concentrated in one source.</p>
+<p>It becomes healthy when it is recognized, reciprocal, bounded, and supported by dignity.</p>
+<p>To build stronger position, a person must not pretend to need nothing.</p>
+<p>They must understand their dependencies, reduce dangerous ones, diversify access, build alternatives, and govern the ways others depend on them.</p>
+<p>The goal is not total independence.</p>
+<p>The goal is dependency with dignity, reciprocity, and choice.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./cp11.html" class="pagination-link" aria-label="Optionality and Exit Power">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Optionality and Exit Power</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./p5.html" class="pagination-link" aria-label="Part V — Narrative and Frame Control">
+        <span class="nav-page-text">Part V — Narrative and Frame Control</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
